@@ -1,0 +1,49 @@
+text,sentiment
+"Excellent quality and quick delivery",positive
+"Really happy with my purchase",positive
+"Works perfectly and feels durable",positive
+"Fantastic value for the price",positive
+"Customer service was friendly and helpful",positive
+"Love the design and comfortable fit",positive
+"Arrived early and packaged beautifully",positive
+"The battery lasts all day",positive
+"Easy setup and impressive performance",positive
+"Would definitely recommend this product",positive
+"Great materials and smooth operation",positive
+"Very reliable and exceeded expectations",positive
+"A wonderful experience from start to finish",positive
+"The item looks great and works well",positive
+"Satisfied with the quality and service",positive
+"Prompt shipping and excellent support",positive
+"Terrible quality and slow delivery",negative
+"Very disappointed with my purchase",negative
+"Stopped working after one day",negative
+"Waste of money and overpriced",negative
+"Customer service ignored my complaint",negative
+"Uncomfortable fit and poor design",negative
+"Package arrived damaged and late",negative
+"Battery dies within an hour",negative
+"Difficult setup and poor performance",negative
+"Would never recommend this product",negative
+"Cheap materials and unreliable operation",negative
+"The item broke almost immediately",negative
+"Frustrating experience and no refund",negative
+"Missing parts and defective packaging",negative
+"Unhappy with quality and service",negative
+"Delayed shipping and rude support",negative
+"The product arrived on Tuesday",neutral
+"The package contains two items",neutral
+"I ordered the blue version",neutral
+"The instructions are printed on paper",neutral
+"The device uses a USB cable",neutral
+"The box weighs about one kilogram",neutral
+"The item is available in three sizes",neutral
+"I bought this for my office",neutral
+"The screen measures six inches",neutral
+"The delivery took four days",neutral
+"The label lists the ingredients",neutral
+"I received the standard model",neutral
+"The product comes with a case",neutral
+"The order was placed last week",neutral
+"The warranty is listed on the box",neutral
+"The product has a plastic cover",neutral
